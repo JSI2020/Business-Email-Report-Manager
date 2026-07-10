@@ -1,0 +1,29 @@
+Feature Name:
+Report Generator
+
+Command or Menu Option to Test:
+Run `python business_assistant.py` and choose option 2.
+
+Example Input:
+Report type: sales
+Data: {"Jan": 50000, "Feb": 65000, "Mar": 70000}
+Period: Q1 2026
+
+Example Output:
+Sales Report - Q1 2026
+Date: 2026-06-30
+
+Executive Summary
+This report reviews sales performance for Q1 2026.
+
+Key Metrics
+- Total: 185000.0
+- Average: 61666.666666666664
+- Highest Value: 70000.0
+- Lowest Value: 50000.0
+- Growth: 40.0%
+- Trend: increasing
+
+Recommendations
+- Review the strongest period and identify what contributed to performance.
+- Use the trend and growth results to guide the next business decision.

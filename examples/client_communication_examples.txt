@@ -1,0 +1,26 @@
+Feature Name:
+Client Communication Drafter
+
+Command or Menu Option to Test:
+Run `python business_assistant.py` and choose option 5.
+
+Example Input:
+Communication type: status update
+Client: ABC Technologies
+Context: The first project milestone has been completed and the next review is ready.
+Tone: professional
+
+Example Output:
+Dear ABC Technologies,
+
+I am writing to provide a clear update on the current project status.
+
+Context:
+The first project milestone has been completed and the next review is ready.
+
+In a professional tone, I would like to confirm that our focus is on providing clear communication, reliable follow-through, and a practical next step.
+
+Please review the information above and let me know a convenient time to discuss the next action.
+
+Best regards,
+[Your Name]

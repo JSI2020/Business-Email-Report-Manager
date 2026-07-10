@@ -1,0 +1,27 @@
+Feature Name:
+Smart Email Writer
+
+Command or Menu Option to Test:
+Run `python business_assistant.py` and choose option 1.
+
+Example Input:
+Purpose: Share Q2 sales update
+Recipient: stakeholders
+Tone: professional
+Research topic: market trends
+
+Example Output:
+Subject: Share Q2 Sales Update
+
+Dear Stakeholders,
+
+I hope you are doing well. I am writing to share an update regarding Share Q2 sales update.
+
+This message is prepared in a professional tone so it is clear, respectful, and appropriate for the audience.
+
+Relevant research insight: Market trend research suggests businesses are prioritizing automation, data-driven decisions, and faster customer response times.
+
+Please let me know if you have any questions or would like to discuss this in more detail.
+
+Best regards,
+[Your Name]

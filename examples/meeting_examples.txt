@@ -1,0 +1,35 @@
+Feature Name:
+Meeting Summarizer
+
+Command or Menu Option to Test:
+Run `python business_assistant.py` and choose option 3.
+
+Example Input:
+Date: 2026-06-30
+Attendees: Sales Team, Product Team
+Notes: Team agreed to update the sales dashboard. Omar will prepare Q2 numbers. Marketing need to share campaign results. Next meeting set for July 7.
+
+Example Output:
+Meeting Summary
+Date: 2026-06-30
+Attendees: Sales Team, Product Team
+
+Summary
+The meeting covered the main business topics listed in the notes, including progress updates, decisions, and follow-up work.
+
+Key Discussion Points
+- Team agreed to update the sales dashboard
+- Omar will prepare Q2 numbers
+- Marketing need to share campaign results
+- Next meeting set for July 7
+
+Decisions Made
+- Team agreed to update the sales dashboard
+- Next meeting set for July 7
+
+Action Items
+- Omar will prepare Q2 numbers
+- Marketing need to share campaign results
+
+Next Meeting Date
+Next meeting set for July 7

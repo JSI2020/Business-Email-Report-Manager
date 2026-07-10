@@ -1,0 +1,29 @@
+Feature Name:
+Data Analyzer
+
+Command or Menu Option to Test:
+Run `python business_assistant.py` and choose option 4.
+
+Example Input:
+Query: Analyze monthly revenue growth
+Data: {"Jan": 50000, "Feb": 65000, "Mar": 70000}
+
+Example Output:
+Business Data Analysis
+
+Answer to Query
+Analyze monthly revenue growth
+
+Calculated Values
+- Total: 185000.0
+- Average: 61666.666666666664
+- Highest Value: 70000.0
+- Lowest Value: 50000.0
+- Growth: 40.0%
+- Trend: increasing
+
+Interpretation
+The data shows an increasing trend. Growth from the first value to the last value is 40.0%, which helps explain the overall direction of the business performance.
+
+Recommendation
+Build on the current momentum and identify the actions causing growth.
